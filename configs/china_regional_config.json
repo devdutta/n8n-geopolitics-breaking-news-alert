@@ -1,0 +1,70 @@
+{
+  "config_id": "china_regional",
+  "config_name": "China Regional Geopolitical Alerts",
+  "ai_role": "geopolitical analyst specializing in China and Asia-Pacific region",
+  "alert_threshold": 6,
+  "telegram_chat_id": "YOUR_TELEGRAM_CHAT_ID",
+  "retention_days": 7,
+  "schedule_interval": "30min",
+  "primary_keywords": [
+    "china",
+    "chinese",
+    "beijing",
+    "xi jinping",
+    "taiwan"
+  ],
+  "secondary_keywords": [
+    "military",
+    "strait",
+    "south china sea",
+    "sanctions",
+    "trade war",
+    "hong kong",
+    "missile",
+    "naval",
+    "warship",
+    "fighter jet",
+    "belt and road",
+    "quad",
+    "aukus",
+    "spratly",
+    "paracel",
+    "diplomacy",
+    "conflict",
+    "tension",
+    "escalation",
+    "tariff"
+  ],
+  "scoring_criteria": [
+    {
+      "score_min": 9,
+      "score_max": 10,
+      "category": "Military Action",
+      "description": "Taiwan strait incursions, naval confrontations, missile launches, military exercises near Taiwan"
+    },
+    {
+      "score_min": 8,
+      "score_max": 9,
+      "category": "Conflict Escalation",
+      "description": "South China Sea tensions, fighter jet incidents, naval standoffs, sanctions announcements"
+    },
+    {
+      "score_min": 7,
+      "score_max": 8,
+      "category": "Trade/Economic",
+      "description": "Major tariffs, trade restrictions, technology bans, economic sanctions"
+    },
+    {
+      "score_min": 6,
+      "score_max": 7,
+      "category": "Diplomatic Tensions",
+      "description": "High-level diplomatic disputes, QUAD/AUKUS developments, Belt & Road controversies"
+    },
+    {
+      "score_min": 5,
+      "score_max": 6,
+      "category": "Strategic Developments",
+      "description": "Military partnerships, regional summits, strategic agreements"
+    }
+  ]
+}

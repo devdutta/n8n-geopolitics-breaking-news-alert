@@ -1,0 +1,111 @@
+{
+  "config": {
+    "config_id": "russia_ukraine",
+    "config_name": "Russia-Ukraine War Alerts",
+    "ai_role": "Eastern Europe conflict analyst specializing in Russia-Ukraine war",
+    "alert_threshold": 6,
+    "telegram_chat_id": "YOUR_TELEGRAM_CHAT_ID",
+    "retention_days": 7,
+    "schedule_interval": "30min",
+    "schedule_cron": null,
+    "is_active": true
+  },
+  "keywords": {
+    "primary": [
+      "russia",
+      "russian",
+      "ukraine",
+      "ukrainian",
+      "putin",
+      "zelensky",
+      "kyiv",
+      "kremlin"
+    ],
+    "secondary": [
+      "missile",
+      "strike",
+      "nato",
+      "sanctions",
+      "front line",
+      "crimea",
+      "donbas",
+      "offensive",
+      "counteroffensive",
+      "drone",
+      "artillery",
+      "military aid",
+      "invasion",
+      "bombing",
+      "casualties",
+      "nuclear",
+      "escalation",
+      "war crimes",
+      "occupation",
+      "liberation"
+    ]
+  },
+  "rss_feeds": [
+    {
+      "feed_url": "http://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "feed_name": "BBC Europe",
+      "is_enabled": true
+    },
+    {
+      "feed_url": "https://www.reuters.com/rssfeed/worldNews",
+      "feed_name": "Reuters World",
+      "is_enabled": true
+    },
+    {
+      "feed_url": "https://kyivindependent.com/feed/",
+      "feed_name": "Kyiv Independent",
+      "is_enabled": true
+    },
+    {
+      "feed_url": "https://www.theguardian.com/world/europe-news/rss",
+      "feed_name": "Guardian Europe",
+      "is_enabled": true
+    },
+    {
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Europe.xml",
+      "feed_name": "New York Times Europe",
+      "is_enabled": true
+    },
+    {
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "feed_name": "Al Jazeera",
+      "is_enabled": true
+    }
+  ],
+  "scoring_rules": [
+    {
+      "score_min": 9,
+      "score_max": 10,
+      "category": "Major Military Action",
+      "description": "Missile strikes on civilian infrastructure, major offensives, nuclear threats, mass casualties"
+    },
+    {
+      "score_min": 8,
+      "score_max": 9,
+      "category": "Active Combat",
+      "description": "Front line advances/retreats, drone attacks, artillery barrages, significant military operations"
+    },
+    {
+      "score_min": 7,
+      "score_max": 8,
+      "category": "Strategic Developments",
+      "description": "NATO military aid, sanctions packages, territorial gains/losses, war crimes investigations"
+    },
+    {
+      "score_min": 6,
+      "score_max": 7,
+      "category": "Diplomatic/Security",
+      "description": "Peace negotiations, NATO expansion, defense agreements, international summits"
+    },
+    {
+      "score_min": 5,
+      "score_max": 6,
+      "category": "Tactical Updates",
+      "description": "Daily operational updates, equipment deliveries, military mobilization, policy statements"
+    }
+  ]
+}

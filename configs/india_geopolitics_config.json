@@ -1,0 +1,70 @@
+{
+  "config_id": "india_geopolitics",
+  "config_name": "India Geopolitical Alerts",
+  "ai_role": "geopolitical news analyst for India",
+  "alert_threshold": 6,
+  "telegram_chat_id": "YOUR_TELEGRAM_CHAT_ID",
+  "retention_days": 7,
+  "schedule_interval": "30min",
+  "primary_keywords": [
+    "india",
+    "indian",
+    "delhi",
+    "modi",
+    "jaishankar"
+  ],
+  "secondary_keywords": [
+    "military",
+    "skirmish",
+    "strike",
+    "missile",
+    "brahmos",
+    "drone",
+    "conflict",
+    "kashmir",
+    "myanmar",
+    "pakistan",
+    "border",
+    "tariff",
+    "defense deal",
+    "notam",
+    "trade deal",
+    "sanction",
+    "geopolitic",
+    "diplomat",
+    "treaty",
+    "agreement"
+  ],
+  "scoring_criteria": [
+    {
+      "score_min": 9,
+      "score_max": 10,
+      "category": "Military Action",
+      "description": "Missile strikes, combat, border clashes, military skirmishes"
+    },
+    {
+      "score_min": 8,
+      "score_max": 9,
+      "category": "Conflict Updates",
+      "description": "Escalations, casualties, tactical developments, NOTAM alerts"
+    },
+    {
+      "score_min": 7,
+      "score_max": 8,
+      "category": "Trade/Economic",
+      "description": "Tariffs, sanctions, major trade deals, economic tensions"
+    },
+    {
+      "score_min": 6,
+      "score_max": 7,
+      "category": "Defense Agreements",
+      "description": "Arms deals, military pacts, defense partnerships"
+    },
+    {
+      "score_min": 5,
+      "score_max": 6,
+      "category": "Diplomatic",
+      "description": "Treaties, strategic partnerships, diplomatic visits"
+    }
+  ]
+}
